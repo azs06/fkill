@@ -1,0 +1,35 @@
+# Compiled binary (this module builds to `fkill`)
+/fkill
+fkill.exe
+
+# Generic Go build/test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace file (local, per-machine)
+go.work
+go.work.sum
+
+# Coverage output
+coverage.txt
+coverage.html
+*.cover
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Env / local config
+.env
+.env.local
